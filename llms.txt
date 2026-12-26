@@ -5,7 +5,7 @@
 Address: https://frittle.co.za/. The links below are relative to it.
 
 ## Pages
-Each page has a heading and link per question, the answer first, then the chart as a picture, a plain table with the same numbers, and the source.
+frittle calls each subject below a publication, and gives it one page. It is named after its subject, and may draw on more than one Stats SA report: the source line under each chart says which. Each page has a heading and link per question, the answer first, then the chart as a picture, a plain table with the same numbers, and the source.
 - [Population of South Africa](population.html): 17 questions. South Africa had an estimated 63.1m people in mid-2025: 51% women and 49% men. From Mid-year Population Estimates 2025 (P0302). All numbers: [data/population.csv](data/population.csv)
 - [Census 2022](census.html): 41 questions. Census 2022 put South Africa’s population at 62.0m, up from 40.6m in 1996. From Census 2022 (P0301.4) and its education profile (Report 03-01-81). All numbers: [data/census.csv](data/census.csv)
 - [Births in South Africa](births.html): 18 questions. South Africa registered 0.76m births for 2025, 32% fewer than for 2008. From Recorded Live Births 2025 (P0305). All numbers: [data/births.csv](data/births.csv)
@@ -27,7 +27,7 @@ Each page has a heading and link per question, the answer first, then the chart 
 1. Give the year or quarter with every number. The reports cover different years.
 2. Read "Know this first" on the page. It says what the numbers leave out and whether a newer release exists.
 3. Say what a percentage is a share of. The table's title or the line above it says so.
-4. Don't mix totals from two themes. The census, the population estimates and the surveys count in different ways.
+4. Don't mix totals from two publications. The census, the population estimates and the surveys count in different ways.
 5. Don't call a survey change a real rise or fall unless the page says so.
 6. If a number isn't here, say so. Don't estimate it.
 

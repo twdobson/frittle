@@ -1,5 +1,5 @@
 {
-// The site works without this file. It adds: data files open on the page, moving views play, posts open large, and inside a preview frame the theme links swap the page in place.
+// The site works without this file. It adds: data files open on the page, moving views play, posts open large, and inside a preview frame the publication links swap the page in place.
 // Cards on the About page: pick what to compare by, and they move into that order.
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 document.addEventListener('click',e=>{const b=e.target.closest('.pack button');if(!b)return;const p=b.closest('.pack'),l=p.querySelector('.cards'),k=b.dataset.k,c=[...l.children],was=c.map(x=>x.getBoundingClientRect());
@@ -10,7 +10,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('.pack button');i
 document.addEventListener('error',e=>{const v=e.target;if(v.tagName!=='VIDEO'||v.dataset.whole)return;v.dataset.whole=1;fetch(v.getAttribute('src')).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{v.src=URL.createObjectURL(b)}).catch(()=>{})},true);
 document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')views.forEach(v=>{if(v.snd)v.ctl.querySelector('.sound').click()})},true);
 const label=()=>document.querySelectorAll('.stack').forEach(t=>{const h=[...t.rows[0].cells];t.querySelectorAll('tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i].textContent))});
-const tabInView=()=>{const c=document.querySelector('.rail [aria-current]'),r=c&&c.parentElement;if(r&&r.scrollHeight>r.clientHeight)r.scrollTop=c.offsetTop-r.clientHeight/2};
+const tabInView=()=>{const c=document.querySelector('.rail [aria-current]'),r=c&&c.parentElement;if(r&&r.scrollHeight>r.clientHeight)r.scrollTop=c.offsetTop-r.clientHeight/2;if(r&&r.scrollWidth>r.clientWidth)r.scrollLeft=c.offsetLeft-(r.clientWidth-c.offsetWidth)/2};
+// Phones: the row of tabs slides away while reading down, and comes back on the way up.
+let lastY=0;addEventListener('scroll',()=>{const y=scrollY;if(Math.abs(y-lastY)<8)return;document.documentElement.classList.toggle('down',y>lastY&&y>120);lastY=y},{passive:true});
 document.body.insertAdjacentHTML('beforeend','<dialog id="file"><header><b id="fname"></b><button id="copy">Copy</button><button id="close">Close</button></header><pre id="ftext"></pre></dialog>');
 const $=i=>document.getElementById(i),d=$('file'),framed=window.self!==window.top;
 const openFile=async a=>{$('fname').textContent=a.getAttribute('href');$('ftext').textContent='Loading…';$('copy').textContent='Copy';if(!d.open)d.showModal();
