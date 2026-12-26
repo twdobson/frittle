@@ -1,0 +1,11 @@
+place,official_unemployment_rate_pct_2026Q2,likely_range_low,likely_range_high,official_rate_pct_2025Q2,change_percentage_points,is_the_change_real,broader_rate_LU3_pct_2026Q2,unemployed_thousands_2026Q2,labour_force_thousands_2026Q2,source_P0211
+Eastern Cape,47.5,44.1,50.9,39.5,8.0,highly significant (p = 0.00),54.1,1219,2565,"Table E, page 7"
+North West,38.1,33.2,43.0,40.1,-2.0,NOT statistically significant: do not call this a real rise or fall (p = 0.56),56.0,541,1419,"Table E, page 7"
+Free State,37.3,32.9,41.7,38.5,-1.2,NOT statistically significant: do not call this a real rise or fall (p = 0.55),44.0,458,1227,"Table E, page 7"
+Mpumalanga,36.6,33.8,39.4,34.0,2.6,NOT statistically significant: do not call this a real rise or fall (p = 0.25),48.3,734,2004,"Table E, page 7"
+Gauteng,34.6,32.8,36.4,33.8,0.8,NOT statistically significant: do not call this a real rise or fall (p = 0.37),40.5,2697,7791,"Table E, page 7"
+KwaZulu-Natal,32.5,30.1,34.9,33.4,-0.9,NOT statistically significant: do not call this a real rise or fall (p = 0.56),47.8,1310,4035,"Table E, page 7"
+Limpopo,32.0,29.8,34.2,35.0,-3.0,borderline: the p-value rounds to 0.05,46.7,713,2225,"Table E, page 7"
+Northern Cape,28.7,25.3,32.1,32.7,-4.0,NOT statistically significant: do not call this a real rise or fall (p = 0.19),47.1,125,434,"Table E, page 7"
+Western Cape,19.5,17.4,21.6,21.1,-1.6,NOT statistically significant: do not call this a real rise or fall (p = 0.11),26.1,685,3520,"Table E, page 7"
+South Africa,33.6,32.7,34.5,33.2,0.4,NOT statistically significant: do not call this a real rise or fall (p = 0.48),43.8,8481,25220,"Table A, page 1"

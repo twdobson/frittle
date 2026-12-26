@@ -1,0 +1,9 @@
+place,official_unemployment_rate_pct_2026Q2,likely_range_low,likely_range_high,official_rate_pct_2025Q2,change_percentage_points,is_the_change_real,broader_rate_LU3_pct_2026Q2,unemployed_thousands_2026Q2,labour_force_thousands_2026Q2,source_P0211
+Johannesburg,35.9,32.5,39.3,33.0,2.9,borderline: the p-value rounds to 0.05,40.1,1068,2977,"Table 2.3, page 38"
+Ekurhuleni,34.6,31.8,37.4,34.7,-0.1,NOT statistically significant: do not call this a real rise or fall (p = 0.96),42.7,650,1878,"Table 2.3, page 38"
+Tshwane (Pretoria),34.2,31.1,37.3,30.8,3.4,statistically significant (p = 0.01),38.8,651,1901,"Table 2.3, page 39"
+Nelson Mandela Bay (Gqeberha),33.1,28.9,37.3,26.4,6.7,highly significant (p = 0.00),38.1,183,554,"Table 2.3, page 32"
+Mangaung (Bloemfontein),33.0,28.1,37.9,31.5,1.5,NOT statistically significant: do not call this a real rise or fall (p = 0.66),41.2,110,332,"Table 2.3, page 34"
+Buffalo City (East London),30.5,24.9,36.1,28.6,1.9,NOT statistically significant: do not call this a real rise or fall (p = 0.39),35.3,118,385,"Table 2.3, page 32"
+Cape Town,21.9,19.5,24.3,23.3,-1.4,NOT statistically significant: do not call this a real rise or fall (p = 0.27),24.3,516,2359,"Table 2.3, page 30"
+eThekwini (Durban),21.2,18.5,23.9,26.8,-5.6,statistically significant (p = 0.03),37.8,347,1636,"Table 2.3, page 36"

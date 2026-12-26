@@ -1,0 +1,181 @@
+{
+ "place": "South Africa",
+ "period": "April to June 2026",
+ "publisher": "Statistics South Africa (Stats SA)",
+ "republished_by": "frittle",
+ "how_to_credit": "Source: Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), via frittle",
+ "figures": [
+  {
+   "figure": "Official unemployment rate (LU1)",
+   "series_id": "unemployment.official.ZA",
+   "value": 33.6,
+   "unit": "% of the labour force",
+   "text": "33.6%",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    32.7,
+    34.5
+   ],
+   "a_year_earlier": "33.2%",
+   "change_on_a_year_earlier": "up 0.4 percentage points",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.48)",
+   "all_quarters": {
+    "April to June 2025": 33.2,
+    "July to September 2025": 31.9,
+    "October to December 2025": 31.4,
+    "January to March 2026": 32.7,
+    "April to June 2026": 33.6
+   },
+   "definition": "Unemployment rate is the proportion of the labour force that is unemployed.",
+   "note": "A share of the labour force, not of all people. Leaves out people who want work but are not looking.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Unemployment plus potential labour force (LU3)",
+   "series_id": "unemployment.lu3.ZA",
+   "value": 43.8,
+   "unit": "% of the labour force plus the potential labour force",
+   "text": "43.8%",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    43.0,
+    44.6
+   ],
+   "a_year_earlier": "43.0%",
+   "change_on_a_year_earlier": "up 0.8 percentage points",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.08)",
+   "all_quarters": {
+    "April to June 2025": 43.0,
+    "July to September 2025": 42.4,
+    "October to December 2025": 42.1,
+    "January to March 2026": 43.7,
+    "April to June 2026": 43.8
+   },
+   "definition": null,
+   "note": "The broader rate: adds people who want work but are not in the labour force. Closest to what is often called \"expanded\" unemployment, but the report does not call it that, so do not join it to the older expanded series.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Unemployed people (official definition)",
+   "series_id": "unemployed.ZA",
+   "value": 8481.0,
+   "unit": "thousand people",
+   "text": "8,481 thousand",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    8198.0,
+    8764.0
+   ],
+   "a_year_earlier": "8,367 thousand",
+   "change_on_a_year_earlier": "up 114 thousand (+1.4%)",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.50)",
+   "all_quarters": {
+    "April to June 2025": 8367.0,
+    "July to September 2025": 8007.0,
+    "October to December 2025": 7836.0,
+    "January to March 2026": 8137.0,
+    "April to June 2026": 8481.0
+   },
+   "definition": "Unemployed persons according to the Official definition are those (aged 15–64 years) who: a) were not employed in the reference week; and b) actively looked for work or tried to start a business in the four weeks preceding the survey interview; and c) were available for work, i.e. would have been able to start work or a business in the reference week; or d) had not actively looked for work in the past four weeks but had a job or business to start at a definite date in the future and were available.",
+   "note": "Leaves out people who want work but are not looking.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Employed people",
+   "series_id": "employed.ZA",
+   "value": 16739.0,
+   "unit": "thousand people",
+   "text": "16,739 thousand",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    16509.0,
+    16969.0
+   ],
+   "a_year_earlier": "16,807 thousand",
+   "change_on_a_year_earlier": "down 68 thousand (-0.4%)",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.67)",
+   "all_quarters": {
+    "April to June 2025": 16807.0,
+    "July to September 2025": 17055.0,
+    "October to December 2025": 17099.0,
+    "January to March 2026": 16754.0,
+    "April to June 2026": 16739.0
+   },
+   "definition": "Employed persons are those aged 15–64 years who, during the reference week, did any work for at least one hour, or had a job or business but were not at work (i.e. were temporarily absent).",
+   "note": "One hour of work in the reference week is enough to count. Covers ages 15-64.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Labour force",
+   "series_id": "labour_force.ZA",
+   "value": 25220.0,
+   "unit": "thousand people",
+   "text": "25,220 thousand",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    24923.0,
+    25517.0
+   ],
+   "a_year_earlier": "25,174 thousand",
+   "change_on_a_year_earlier": "up 46 thousand (+0.2%)",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.81)",
+   "all_quarters": {
+    "April to June 2025": 25174.0,
+    "July to September 2025": 25062.0,
+    "October to December 2025": 24935.0,
+    "January to March 2026": 24891.0,
+    "April to June 2026": 25220.0
+   },
+   "definition": "The labour force comprises all persons who are employed, plus all persons who are unemployed.",
+   "note": "Employed plus unemployed.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Working-age population (15-64)",
+   "series_id": "population.ZA",
+   "value": 42310.0,
+   "unit": "thousand people",
+   "text": "42,310 thousand",
+   "period": "April to June 2026",
+   "a_year_earlier": "41,822 thousand",
+   "change_on_a_year_earlier": "up 488 thousand (+1.2%)",
+   "is_the_change_real": "not tested: Stats SA prints no test for this series",
+   "all_quarters": {
+    "April to June 2025": 41822.0,
+    "July to September 2025": 41948.0,
+    "October to December 2025": 42068.0,
+    "January to March 2026": 42189.0,
+    "April to June 2026": 42310.0
+   },
+   "definition": "Working age population: The working age population consists of all individuals aged 15 years and older who are considered capable of working regardless of their employment status.",
+   "note": "This report covers ages 15-64 only.",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  },
+  {
+   "figure": "Labour force participation rate",
+   "series_id": "participation_rate.ZA",
+   "value": 59.6,
+   "unit": "% of the working-age population",
+   "text": "59.6%",
+   "period": "April to June 2026",
+   "likely_range_95": [
+    58.9,
+    60.3
+   ],
+   "a_year_earlier": "60.2%",
+   "change_on_a_year_earlier": "down 0.6 percentage points",
+   "is_the_change_real": "NOT statistically significant: do not call this a real rise or fall (p = 0.20)",
+   "all_quarters": {
+    "April to June 2025": 60.2,
+    "July to September 2025": 59.7,
+    "October to December 2025": 59.3,
+    "January to March 2026": 59.0,
+    "April to June 2026": 59.6
+   },
+   "definition": "Labour force participation rate is the proportion of the working-age population that is either employed or unemployed.",
+   "note": "",
+   "source": "Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), Table A, page 1"
+  }
+ ],
+ "not_here": "Towns, townships, districts, wages, graduates and years before 2025."
+}

@@ -1,0 +1,102 @@
+# frittle: the jobs database, a guide for AI tools
+
+> Unemployment and jobs in South Africa, from Stats SA's Quarterly Labour Force Survey (P0211). Newest quarter held here: April to June 2026. Oldest: April to June 2025. Free to read, no sign-up.
+
+Stats SA released July to September 2026 on 10 November 2026; it is not loaded here, so say which quarter your numbers are for.
+
+Links below are relative to the site's address.
+
+## Start here
+- [Jobs page](../jobs.html): the national rate, provinces and young people, in plain text. Sections: `#unemployment-rate`, `#by-province`, `#young-people`.
+- [National rate by quarter](unemployment-rate.csv)
+- [By province](by-province.csv)
+- [By metro](by-metro.csv)
+- [By age](by-age.csv)
+
+## How to answer well
+1. Say which rate you mean. The official rate counts people looking for work. The broader rate (LU3) adds people who want work but aren't looking, and people who are looking but can't start yet. Don't mix them.
+2. A rate is a share of the labour force (working or looking for work), not of all people.
+3. Give the quarter with every number.
+4. Before calling a change a rise or fall, read `is_the_change_real`. If it says "NOT statistically significant", say the change is too small to call. If it says "not tested", say so.
+5. If two likely ranges overlap, don't say one place is clearly higher.
+6. "held back" means the printed number looks wrong. Don't quote or guess it.
+7. If a number isn't here, say so. Don't estimate it.
+
+Counts in the files are in thousands: 8481 means 8,481,000 people.
+
+## Not here
+Wages, graduates, towns, townships, districts, July to September 2026 onwards, and years before 2025.
+
+## How to credit
+Source: Stats SA, Quarterly Labour Force Survey Q2 2026 (P0211), via frittle.
+The numbers are Stats SA's. Anything marked "our calculation" is frittle's own analysis, not Stats SA's.
+
+## One link per place
+Each has the rates, counts, definitions, likely ranges and yearly change.
+- [South Africa](places/south-africa.json)
+- [Eastern Cape](places/eastern-cape.json)
+- [North West](places/north-west.json)
+- [Free State](places/free-state.json)
+- [Mpumalanga](places/mpumalanga.json)
+- [Gauteng](places/gauteng.json)
+- [KwaZulu-Natal](places/kwazulu-natal.json)
+- [Limpopo](places/limpopo.json)
+- [Northern Cape](places/northern-cape.json)
+- [Western Cape](places/western-cape.json)
+- [Cape Town](places/cape-town.json)
+- [Buffalo City (East London)](places/buffalo-city.json)
+- [Nelson Mandela Bay (Gqeberha)](places/nelson-mandela-bay.json)
+- [Mangaung (Bloemfontein)](places/mangaung.json)
+- [eThekwini (Durban)](places/ethekwini.json)
+- [Ekurhuleni](places/ekurhuleni.json)
+- [Johannesburg](places/johannesburg.json)
+- [Tshwane (Pretoria)](places/tshwane.json)
+
+## Every other number, by topic
+Each file has up to five quarters, the change on the year and on the quarter, and the page in the report. An empty cell means the report prints no number.
+- [Absorption rate (employment-to-population ratio)](all/absorption-rate.csv): 34 rows
+- [Employed people, by age](all/employed-by-age.csv): 15 rows
+- [Employed people, by education](all/employed-by-education.csv): 21 rows
+- [Employed people, by population group](all/employed-by-group.csv): 4 rows
+- [Employed people, by weekly hours](all/employed-by-hours.csv): 15 rows
+- [Employed people, by industry (also by province)](all/employed-by-industry.csv): 165 rows. Some numbers are held back
+- [Employed people, by formal or informal job](all/employed-by-job.csv): 6 rows
+- [Employed people, by marital status](all/employed-by-marital.csv): 5 rows
+- [Employed people, by occupation](all/employed-by-occupation.csv): 53 rows
+- [Employed people, by province and metro](all/employed-by-place.csv): 23 rows
+- [Employed people, by formal or informal sector](all/employed-by-sector.csv): 76 rows
+- [Employed people, by sex](all/employed-by-sex.csv): 2 rows
+- [Employed people, by employee, employer or own-account](all/employed-by-status.csv): 12 rows
+- [Employed people, by employment status (newer classes)](all/employed-by-status18.csv): 15 rows
+- [Employed people, by employment status (newer classes, detailed)](all/employed-by-status18d.csv): 33 rows
+- [Employed people, by whether studying](all/employed-by-studying.csv): 2 rows
+- [Employed people, contracts, benefits, tax, unions and pay rises](all/employed-conditions.csv): 111 rows
+- [Inactivity rate](all/inactivity-rate.csv): 41 rows
+- [Labour force](all/labour-force.csv): 34 rows
+- [Long-term unemployment, share of the labour force](all/long-term-unemployment-share-labour-force.csv): 1 rows
+- [Long-term unemployment, share of the unemployed](all/long-term-unemployment-share-unemployed.csv): 1 rows
+- [Young people 15-24 not in employment, education or training (NEET)](all/neet-15-24.csv): 16 rows
+- [Young people 15-34 not in employment, education or training (NEET)](all/neet-15-34.csv): 16 rows. Some numbers are held back
+- [NEET rate, ages 15-24](all/neet-rate-15-24.csv): 16 rows
+- [NEET rate, ages 15-34](all/neet-rate-15-34.csv): 16 rows
+- [People doing unpaid non-market activities for their household](all/nonmarket.csv): 89 rows
+- [People outside the labour force](all/outside-labour-force.csv): 54 rows
+- [Outside the labour force and not in the potential labour force](all/outside-labour-force-other.csv): 3 rows
+- [Labour force participation rate](all/participation-rate.csv): 34 rows
+- [Working-age population (15-64)](all/population.csv): 34 rows
+- [Potential labour force](all/potential-labour-force.csv): 3 rows
+- [Available potential job-seekers](all/potential-labour-force-available.csv): 3 rows
+- [Other available potential job-seekers](all/potential-labour-force-available-other.csv): 3 rows
+- [Discouraged job-seekers](all/potential-labour-force-discouraged.csv): 3 rows
+- [Unavailable job-seekers](all/potential-labour-force-unavailable.csv): 3 rows
+- [Survey response rate](all/response-rate.csv): 23 rows
+- [Time-related underemployment](all/underemployed.csv): 25 rows
+- [Time-related underemployment, share of employment](all/underemployed-share-employed.csv): 3 rows
+- [Time-related underemployment, share of the labour force](all/underemployed-share-labour-force.csv): 3 rows
+- [Unemployed people (official definition)](all/unemployed.csv): 55 rows
+- [Unemployed people who worked in the past 5 years, by previous job](all/unemployed-worked-past-5y.csv): 23 rows
+- [Unemployment plus time-related underemployment (LU2)](all/unemployment-lu2.csv): 34 rows
+- [Unemployment plus potential labour force (LU3)](all/unemployment-lu3.csv): 34 rows
+- [Composite measure of labour underutilisation (LU4)](all/unemployment-lu4.csv): 34 rows
+- [Official unemployment rate (LU1)](all/unemployment-official.csv): 34 rows
+

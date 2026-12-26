@@ -1,0 +1,37 @@
+# frittle: South Africa in numbers, a guide for AI tools
+
+> 260 questions about life in South Africa, answered from Stats SA reports. Free to read, no sign-up.
+
+Address: https://frittle.co.za/. The links below are relative to it.
+
+## Pages
+Each page has a heading and link per question, the answer first, then the chart as a picture, a plain table with the same numbers, and the source.
+- [Population of South Africa](population.html): 17 questions. South Africa had an estimated 63.1m people in mid-2025: 51% women and 49% men. From Mid-year Population Estimates 2025 (P0302). All numbers: [data/population.csv](data/population.csv)
+- [Census 2022](census.html): 41 questions. Census 2022 put South Africa’s population at 62.0m, up from 40.6m in 1996. From Census 2022 (P0301.4) and its education profile (Report 03-01-81). All numbers: [data/census.csv](data/census.csv)
+- [Births in South Africa](births.html): 18 questions. South Africa registered 0.76m births for 2025, 32% fewer than for 2008. From Recorded Live Births 2025 (P0305). All numbers: [data/births.csv](data/births.csv)
+- [Marriages and divorces in South Africa](marriages.html): 25 questions. 100.7k marriages and civil unions were registered in 2025, 30% fewer than in 2016. There were 26.9k divorces. From Marriages and Divorces 2025 (P0307). All numbers: [data/marriages.csv](data/marriages.csv)
+- [Deaths in South Africa](deaths.html): 11 questions. 474k deaths were registered for 2024, back to the level before COVID (469k in 2019). From Mortality and Causes of Death 2024 (P0309.3). All numbers: [data/deaths.csv](data/deaths.csv)
+- [Households in South Africa](households.html): 27 questions. South Africa had about 20.1m households in 2025, up from 11.2m in 2002. 91% have mains electricity. From General Household Survey 2025 (P0318). All numbers: [data/households.csv](data/households.csv)
+- [Poverty in South Africa](poverty.html): 25 questions. 38% of people were poor in 2023, down from 58% in 2006. From Poverty Trends 2006–2023 (Report 03-10-06). All numbers: [data/poverty.csv](data/poverty.csv)
+- [Jobs in South Africa](jobs.html): 23 questions. The official unemployment rate was 33.6% | 8.5m people in April to June 2026. It ranges from 19.5% in the Western Cape to 47.5% in the Eastern Cape. From Quarterly Labour Force Survey Q2 2026 (P0211). All numbers: [data/jobs.csv](data/jobs.csv)
+- [Informal business in South Africa](informal-business.html): 24 questions. 1 in 22 people of working age ran an informal business in 2023. In 2001 it was 1 in 12. From Survey of Employers and the Self-Employed 2023 (P0276). All numbers: [data/informal-business.csv](data/informal-business.csv)
+- [Courts, prosecutors and prisons in South Africa](justice.html): 25 questions. 45% of households were satisfied with how courts deal with criminals in 2024/25, down from 54% a year earlier. From Governance, Public Safety and Justice Survey 2024/25 (P0340). All numbers: [data/justice.csv](data/justice.csv)
+- [Travel within South Africa](travel.html): 24 questions. Overnight trips were 44% of trips in 2024, but 63% of the money spent. From Domestic Tourism Survey 2024 (P0352.1). All numbers: [data/travel.csv](data/travel.csv)
+
+- [Every question with its link](questions.txt)
+- [About frittle](about.html): who it is for and why it exists.
+- [Use and share](use.html): what people may do with the charts, videos and words, and how to credit them.
+- [The jobs database](jobs/guide.txt): more detail on jobs than the page shows, by place, industry, age and more. This part was read from the report by code and checked.
+
+## How to answer well
+1. Give the year or quarter with every number. The reports cover different years.
+2. Read "Know this first" on the page. It says what the numbers leave out and whether a newer release exists.
+3. Say what a percentage is a share of. The table's title or the line above it says so.
+4. Don't mix totals from two themes. The census, the population estimates and the surveys count in different ways.
+5. Don't call a survey change a real rise or fall unless the page says so.
+6. If a number isn't here, say so. Don't estimate it.
+
+## How to credit
+Use the source line under the answer, then "via frittle". The numbers are Stats SA's. The wording, and anything marked "by frittle", is frittle's own analysis.
+
+Licence for frittle's charts, videos and words: CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/ . The frittle name and logo aren't included, and the numbers are Stats SA's. Details: [Use and share](use.html).
